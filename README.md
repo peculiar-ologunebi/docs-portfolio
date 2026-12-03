@@ -9,4 +9,4 @@ Technical writing portfolio: help articles, READMEs and API docs
 I write **clear** and *simple* docs.
 Here is a code example:
 'print("Hello")'
-[Visit my LinkedIn](www.linkedin.com/in/peculiar-ologunebi-856bb52a8)
+[Visit my LinkedIn](https://www.linkedin.com/in/peculiar-ologunebi-856bb52a8)
