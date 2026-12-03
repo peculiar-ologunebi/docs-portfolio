@@ -5,3 +5,8 @@ Technical writing portfolio: help articles, READMEs and API docs
 - Help articles (coming soon)
 - A README sample (coming soon)
 - An API quickstart (coming soon)
+## About me
+I write **clear** and *simple* docs.
+Here is a code example:
+'print("Hello")'
+[Visit my LinkedIn](www.linkedin.com/in/peculiar-ologunebi-856bb52a8)
